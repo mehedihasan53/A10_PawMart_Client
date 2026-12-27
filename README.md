@@ -12,6 +12,8 @@ PawMart is a comprehensive, full-stack pet marketplace that connects pet lovers 
 
 ## 🌐 Live Demo & Links
 
+See the [PawMart case study](https://mehedi-hasan-emon.vercel.app/projects/pawmart) for how one catalogue supports both pet adoption and product orders.
+
 - **🚀 Live Website:** [PawMart Live](https://animated-gingersnap-8dfbae.netlify.app/)
 - **📱 Client Repository:** [GitHub - Client](https://github.com/mehedihasan53/A10_PawMart_Client.git)
 - **⚙️ Server Repository:** [GitHub - Server](https://github.com/mehedihasan53/A10_PawMart_Server.git)
