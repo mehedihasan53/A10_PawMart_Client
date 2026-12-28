@@ -1,24 +1,14 @@
-# � PawMart - Modern Pet Adoption & Supply Platform
+# PawMart | Pet adoption and supplies marketplace
 
-![PawMart Banner](https://img.shields.io/badge/PawMart-Pet--Adoption-orange?style=for-the-badge&logo=pawprint)
-[![Live Site](https://img.shields.io/badge/Live-Website-EA580C?style=for-the-badge&logo=netlify)](https://animated-gingersnap-8dfbae.netlify.app/)
-[![React](https://img.shields.io/badge/React-19.2.0-61DAFB?style=for-the-badge&logo=react)](https://reactjs.org/)
-[![Vite](https://img.shields.io/badge/Vite-7.2.4-646CFF?style=for-the-badge&logo=vite)](https://vitejs.dev/)
-[![Firebase](https://img.shields.io/badge/Firebase-12.6.0-FFCA28?style=for-the-badge&logo=firebase)](https://firebase.google.com/)
+[Mehedi Hasan Emon](https://github.com/mehedihasan53) · [Portfolio](https://mehedi-hasan-emon.vercel.app/) · [Case study](https://mehedi-hasan-emon.vercel.app/projects/pawmart) · [Live demo](https://animated-gingersnap-8dfbae.netlify.app/) · [Express API](https://github.com/mehedihasan53/A10_PawMart_Server)
 
-PawMart is a comprehensive, full-stack pet marketplace that connects pet lovers with adoption opportunities and premium pet supplies. Built with modern React architecture, it features a sophisticated glassmorphism design system, advanced authentication, and powerful admin controls.
+PawMart brings pet adoption listings and pet supplies into one searchable catalog. I built the React interface so visitors can filter results and listing owners can manage their own entries from a dashboard.
 
----
+![PawMart — adoption and shopping landing page](https://raw.githubusercontent.com/mehedihasan53/portfolio_mehedi/4e9e7d5b0190d64f1a210e15dc622262a6eb29d5/public/images/projects/pawmart-ui.jpg)
 
-## 🌐 Live Demo & Links
+## How the catalog works
 
-See the [PawMart case study](https://mehedi-hasan-emon.vercel.app/projects/pawmart) for how one catalogue supports both pet adoption and product orders.
-
-- **🚀 Live Website:** [PawMart Live](https://animated-gingersnap-8dfbae.netlify.app/)
-- **📱 Client Repository:** [GitHub - Client](https://github.com/mehedihasan53/A10_PawMart_Client.git)
-- **⚙️ Server Repository:** [GitHub - Server](https://github.com/mehedihasan53/A10_PawMart_Server.git)
-
----
+React Router handles the pages. TanStack Query and Axios connect the listings and order screens to the Express API. Firebase handles sign-in, and the server stores listings and orders in MongoDB.
 
 ## ✨ Core Features
 
@@ -51,7 +41,7 @@ See the [PawMart case study](https://mehedi-hasan-emon.vercel.app/projects/pawma
 - **System Statistics:** Real-time metrics with growth indicators
 - **Modern UI:** Glassmorphism design with smooth animations and responsive layouts
 
-### � **User Dashboard**
+### 👤 **User Dashboard**
 
 - **Personal Overview:** Spending analytics with interactive charts using Recharts
 - **Order Management:** Complete order history with dynamic data visualization
@@ -84,7 +74,7 @@ See the [PawMart case study](https://mehedi-hasan-emon.vercel.app/projects/pawma
 
 ---
 
-## �️ Technology Stack 
+## Technology stack 
 
 ### **Frontend Architecture**
 
@@ -129,7 +119,10 @@ See the [PawMart case study](https://mehedi-hasan-emon.vercel.app/projects/pawma
 
 ---
 
-## 📁 Project Structures
+<details>
+<summary>Project structure and interface details</summary>
+
+## Project structure
 
 ```
 src/
@@ -205,14 +198,11 @@ src/
 
 ---
 
-## 🔑 Demo Credentials
+</details>
 
-| Role      | Email               | Password    |
-| :-------- | :------------------ | :---------- |
-| **Admin** | `admin@pawmart.com` | `Admin@123` |
-| **User**  | `user@pawmart.com`  | `User@123`  |
+## Demo access
 
----
+Use your own development account to test authenticated screens. Keep credentials out of documentation and version control.
 
 ## 🚀 Installation & Setup 
 
@@ -375,10 +365,10 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👨‍💻 Developer
 
-**Mehedi Hasan**
+**Mehedi Hasan Emon**
 
 - GitHub: [@mehedihasan53](https://github.com/mehedihasan53)
-- Email: mehedihasan53@example.com
+- [Professional portfolio](https://mehedi-hasan-emon.vercel.app/)
 
 ---
 
